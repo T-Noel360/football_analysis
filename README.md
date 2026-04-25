@@ -12,9 +12,10 @@ This project analyzes the International Football Results dataset from Kaggle, co
 ```
 football_analysis/
 ├── data/
-│   └── results.csv
+│   └── results.csv          (downloaded via script)
 ├── notebooks/
 │   └── Football_Analysis.ipynb
+├── download_data.py
 ├── README.md
 └── requirements.txt
 ```
@@ -24,11 +25,15 @@ football_analysis/
    ```bash
    pip install -r requirements.txt
    ```
-2. Open the notebook:
+2. Download the dataset:
+   ```bash
+   python download_data.py
+   ```
+3. Open the notebook:
    ```bash
    jupyter notebook notebooks/Football_Analysis.ipynb
    ```
-3. Run all cells in order.
+4. Run all cells in order (Kernel > Restart & Run All).
 
 ## Analysis Sections
 1. **Basic Exploration** - Dataset size, date range, unique teams, most frequent home team
